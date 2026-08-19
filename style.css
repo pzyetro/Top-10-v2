@@ -1,0 +1,30 @@
+body {
+    text-align: center;
+    background-color: black;
+    color: white;
+    background: linear-gradient(black, rgb(235, 4, 4));
+}
+
+img {
+    opacity: 0, 75;
+    border: 2px black solid;
+    
+    
+}
+
+body:hover {
+    background: linear-gradient(red, grey)
+
+}
+
+
+img {
+    width: 35%;
+    height: 30%;
+
+}
+
+#sexto_sentido {
+    width: 35% !important;
+    height: 30% !important;
+}
